@@ -1,0 +1,18 @@
+{
+ "name": "TrollStoreX Jinsb 源",
+ "description": "TrollStoreX 的 Jinsb 插件源",
+ "packages": [
+  {
+   "id": "ch.xxtou.trollspeed.jinsb",
+   "name": "TrollSpeed",
+   "version": "1.0.1",
+   "author": "TrollSpeed Jinsb port（汉化：TrollStoreX）",
+   "description": "在 SpringBoard 状态栏显示上传/下载网速的悬浮窗，灵感来自 Lessica 的 TrollSpeed。（汉化版）",
+   "section": "状态栏",
+   "file": "packages/ch.xxtou.trollspeed.jinsb-1.0.1.json",
+   "sha256": "76d49e379b050f830262fd41e5067f9d6e83f72d5bc3fd4552f8d02ee3820fb9",
+   "icon": "icons/ch.xxtou.trollspeed.jinsb.png"
+  }
+ ],
+ "icon": "icon.png"
+}
